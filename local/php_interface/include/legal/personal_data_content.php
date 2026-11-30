@@ -228,7 +228,6 @@ $thirdParties = oftalmagLegalThirdPartiesData();
 	<p>5.2. Для реализации прав Субъект может обратиться к Оператору:</p>
 	<ul>
 		<li>по адресу: <?= legal_var($legal['address_legal']) ?>;</li>
-		<li>по адресу склада: <?= legal_var($legal['address_store']) ?>;</li>
 		<li>по e-mail: <?= legal_mailto($legal['email']) ?>;</li>
 		<li>по телефону: <?= legal_tel($legal['phone'], $legal['phone_tel']) ?>.</li>
 	</ul>
@@ -281,6 +280,5 @@ $thirdParties = oftalmagLegalThirdPartiesData();
 		<p>Телефон: <?= legal_tel($legal['phone'], $legal['phone_tel']) ?></p>
 		<p>E-mail: <?= legal_mailto($legal['email']) ?></p>
 		<p>Юридический адрес: <?= legal_var($legal['address_legal']) ?></p>
-		<p>Склад: <?= legal_var($legal['address_store']) ?></p>
 	</div>
 </div>

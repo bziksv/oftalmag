@@ -198,8 +198,7 @@ $thirdParties = oftalmagLegalThirdPartiesData();
 	<p><strong>6. Отзыв согласия:</strong> Субъект персональных данных вправе отозвать согласие на обработку персональных данных, направив уведомление Оператору:</p>
 	<ul>
 		<li>по электронной почте: <?= legal_mailto($legal['email']) ?>;</li>
-		<li>почтой по адресу: <?= legal_var($legal['address_legal']) ?>;</li>
-		<li>по адресу склада: <?= legal_var($legal['address_store']) ?>.</li>
+		<li>почтой по адресу: <?= legal_var($legal['address_legal']) ?>.</li>
 	</ul>
 	<p>В уведомлении должны быть указаны ФИО, контактные данные Субъекта персональных данных и явно выраженная воля на отзыв согласия.</p>
 
@@ -222,6 +221,5 @@ $thirdParties = oftalmagLegalThirdPartiesData();
 		<p>Телефон: <?= legal_tel($legal['phone'], $legal['phone_tel']) ?></p>
 		<p>E-mail: <?= legal_mailto($legal['email']) ?></p>
 		<p>Юридический адрес: <?= legal_var($legal['address_legal']) ?></p>
-		<p>Склад: <?= legal_var($legal['address_store']) ?></p>
 	</div>
 </div>

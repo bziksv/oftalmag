@@ -72,6 +72,5 @@ $thirdParties = oftalmagLegalThirdPartiesData();
 		<p>Телефон: <?= legal_tel($legal['phone'], $legal['phone_tel']) ?></p>
 		<p>E-mail: <?= legal_mailto($legal['email']) ?></p>
 		<p>Юридический адрес: <?= legal_var($legal['address_legal']) ?></p>
-		<p>Склад: <?= legal_var($legal['address_store']) ?></p>
 	</div>
 </div>
