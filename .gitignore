@@ -14,6 +14,7 @@ bitrix/php_interface/*.bak.php
 .htaccess
 .env
 .env.*
+local/datagon/cache_clear.token
 
 # php_interface: игнорируем всё, оставляем только init.php и include-код
 bitrix/php_interface/*
