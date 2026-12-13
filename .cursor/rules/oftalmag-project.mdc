@@ -11,7 +11,9 @@ Bitrix-магазин офтальмологического оборудова�
 
 - GitHub: https://github.com/bziksv/oftalmag
 - Git root: `oftalmag.ru/` (= prod path)
-- Prod: `45.90.35.63`, path `/var/www/oftalmag_ru_usr/data/www/oftalmag.ru`, SSH `almamed`
+- Текущий live: `168.113.181.171`, SSH `almamed`
+- Новый сервер: SSH `217.28.220.186` (`oftalmag-new`), сайт `185.43.7.44`
+- Prod path: `/var/www/oftalmag_ru_usr/data/www/oftalmag.ru`
 - Локально: http://127.0.0.1:8087/ (nginx :8087, php-fpm :9087)
 
 ## Документация

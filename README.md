@@ -9,7 +9,8 @@
 | | |
 |---|---|
 | GitHub | https://github.com/bziksv/oftalmag |
-| Prod | `ssh almamed` → `/var/www/oftalmag_ru_usr/data/www/oftalmag.ru` |
+| Prod сейчас | `ssh almamed` → `/var/www/oftalmag_ru_usr/data/www/oftalmag.ru` |
+| Новый сервер | SSH `217.28.220.186` (`oftalmag-new`), сайт `185.43.7.44`, тот же path |
 | Локально | http://127.0.0.1:8087/ |
 
 ```bash

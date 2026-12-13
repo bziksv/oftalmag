@@ -8,10 +8,14 @@ Bitrix-интернет-магазин офтальмологического о
 |---|---|
 | GitHub | https://github.com/bziksv/oftalmag |
 | **Git root** | `oftalmag.ru/` (= корень сайта на prod) |
-| Prod IP | `45.90.35.63` (SSH: `almamed`) |
+| Текущий live (DNS) | `168.113.181.171` (SSH: `almamed`) |
+| Новый сервер | SSH `217.28.220.186` (`s2.prime-ltd.su`, Host `oftalmag-new`) |
+| Сайт на новом сервере | `185.43.7.44` |
 | Prod path | `/var/www/oftalmag_ru_usr/data/www/oftalmag.ru` |
 | Домен | https://oftalmag.ru |
 | Локально | http://127.0.0.1:8087/ |
+
+Переезд: DNS пока указывает на текущий live. На новом сервере путь уже создан, БД `oftalmag_ru` пустая, PHP сайта 8.3. `./scripts/deploy-prod.sh` пока ходит на `almamed`, пока DNS не переключат.
 
 Родительская папка `oftalmag/` — **не в git**: дампы БД, `.cursorignore`.
 
