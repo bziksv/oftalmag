@@ -31,7 +31,8 @@ $page = $APPLICATION->GetCurPage();
 		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/moremenu.min.js");		
 		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/scrollbar/jquery.scrollbar.min.js");
 		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/main.min.js");		
-		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/jquery.bpopup.min.js");		
+		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/jquery.bpopup.min.js");
+		$APPLICATION->AddHeadScript(SITE_TEMPLATE_PATH."/js/form_captcha.js");
 		$APPLICATION->ShowHead();?>
 <link rel="icon" href="https://oftalmag.ru/favicon.ico" type="image/x-icon">
 
