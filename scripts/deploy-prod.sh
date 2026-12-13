@@ -3,7 +3,7 @@ set -e
 cd "$(dirname "$0")/.."
 SITE_ROOT="$(pwd)"
 PROD_PATH=/var/www/oftalmag_ru_usr/data/www/oftalmag.ru
-HOST=almamed
+HOST=oftalmag-new
 PROD_USER=oftalmag_ru_usr
 REMOTE=origin
 BRANCH=main

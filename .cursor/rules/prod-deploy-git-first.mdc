@@ -33,7 +33,7 @@ cd oftalmag.ru
 ./scripts/deploy-prod.sh
 ```
 
-Скрипт: SSH `almamed` → `git fetch` → `git checkout FETCH_HEAD -- .` → восстановление `license_key.php` → `chown` → сброс кэша.
+Скрипт: SSH `oftalmag-new` → `git fetch` → `git checkout FETCH_HEAD -- .` → восстановление `license_key.php` → `chown` → сброс кэша.
 
 ## Не в git (не трогать при деплое)
 
